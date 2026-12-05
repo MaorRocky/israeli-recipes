@@ -17,7 +17,8 @@ jobs:
         with:
           subject-path: |
             **/SKILL.md
+            **/SKILL_HE.md
       - name: Create GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes --title "$GITHUB_REF_NAME" israeli-recipes/SKILL.md
+        run: gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes --title "$GITHUB_REF_NAME" israeli-recipes/SKILL.md israeli-recipes/SKILL_HE.md
