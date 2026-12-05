@@ -1,6 +1,6 @@
 {
   "author": "MaorRocky",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "food-and-dining",
   "tags": {
     "he": [
@@ -36,6 +36,7 @@
     "gemini-cli",
     "claude-desktop",
     "claude-ai",
-    "chatgpt"
+    "chatgpt",
+    "gemini-spark"
   ]
 }

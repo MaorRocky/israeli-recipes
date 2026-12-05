@@ -12,7 +12,8 @@ The agent uses its own web search and fetch tools.
 - **Claude Code**: copy or link the folder into your skills directory:
   `ln -s "$PWD/israeli-recipes" ~/.claude/skills/israeli-recipes`
 - **Claude.ai / Claude desktop**: zip the `israeli-recipes` folder and upload it under Settings → Capabilities → Skills.
-- **Other agents (ChatGPT, Gemini…)**: paste `SKILL.md` (plus the references) into a custom GPT / Gem's instructions.
+- **Gemini**: zip the `israeli-recipes` folder and upload it as a skill in the Gemini app.
+- **ChatGPT**: paste `SKILL.md` (plus the references) into a custom GPT's instructions.
 
 ## License
 

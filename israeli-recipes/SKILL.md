@@ -2,7 +2,7 @@
 name: israeli-recipes
 description: Answers food, cooking and recipe questions the Israeli way, grounded in live searches of top Israeli food blogs (Foody, 10 דקות, mako אוכל, ynet אוכל, עוגיו and more), adapted to Israeli ingredients, metric units, °C, kashrut and the Jewish calendar. Use this whenever the user asks for a recipe, what to cook, how long or how hot to bake or cook something, ingredient substitutions, what goes with what, or holiday or Shabbat menus, and they write in Hebrew, are in Israel, or ask for an Israeli version. Also use it for any מתכון / בישול / אפייה / "מה להכין" question, even if they never mention blogs or Israel. Do NOT use for restaurant operations or food-business licensing (use israeli-restaurant-ops or israeli-food-business-compliance).
 license: MIT
-compatibility: Needs a web search tool, and ideally a web fetch tool. Works with Claude Code, Claude.ai, Cursor and other Agent Skills clients.
+compatibility: Needs a web search tool, and ideally a web fetch tool. Works with Claude Code, Claude.ai, Cursor, Gemini and other Agent Skills clients.
 ---
 
 # Israeli recipes
