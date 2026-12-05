@@ -1,0 +1,41 @@
+{
+  "author": "MaorRocky",
+  "version": "1.0.2",
+  "category": "food-and-dining",
+  "tags": {
+    "he": [
+      "מתכונים",
+      "בישול",
+      "אפייה",
+      "כשרות",
+      "חגים",
+      "ישראל"
+    ],
+    "en": [
+      "recipes",
+      "cooking",
+      "baking",
+      "kosher",
+      "holidays",
+      "israel"
+    ]
+  },
+  "display_name": {
+    "he": "מתכונים ישראליים",
+    "en": "Israeli Recipes"
+  },
+  "display_description": {
+    "he": "עונה על שאלות בישול ומתכונים בסגנון ישראלי, על סמך חיפוש חי בבלוגי האוכל המובילים בישראל (Foody, 10 דקות, mako אוכל, ynet אוכל, עוגיו ועוד), עם מצרכים שנמכרים בארץ, יחידות מטריות, צלזיוס, כשרות (בשרי, חלבי, פרווה) וחגים. מתאים לשאלות כמו מה להכין, כמה זמן ובאיזה חום לאפות, במה להחליף מצרך, ותפריטים לשבת ולחג.",
+    "en": "Answers cooking and recipe questions the Israeli way, grounded in live searches of top Israeli food blogs (Foody, 10 Dakot, mako, ynet, Oogio and more), with ingredients sold in Israel, metric units, Celsius, kashrut (meat, dairy, parve) and holidays. Covers what to cook, oven times and temperatures, substitutions, and Shabbat and holiday menus."
+  },
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "opencode",
+    "codex",
+    "gemini-cli",
+    "claude-desktop",
+    "claude-ai",
+    "chatgpt"
+  ]
+}

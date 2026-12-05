@@ -1,32 +1,8 @@
 ---
 name: israeli-recipes
-description: Answer food, cooking and recipe questions the Israeli way, grounded in live searches of top Israeli food blogs (Foody, 10 דקות, mako אוכל, ynet אוכל, עוגיו and more), adapted to Israeli ingredients, metric units, °C, kashrut and the Jewish calendar. Use this whenever the user asks for a recipe, what to cook, how long or how hot to bake or cook something, ingredient substitutions, what goes with what, or holiday or Shabbat menus, and they write in Hebrew, are in Israel, or ask for an Israeli version. Also use it for any מתכון / בישול / אפייה / "מה להכין" question, even if they never mention blogs or Israel.
+description: Answers food, cooking and recipe questions the Israeli way, grounded in live searches of top Israeli food blogs (Foody, 10 דקות, mako אוכל, ynet אוכל, עוגיו and more), adapted to Israeli ingredients, metric units, °C, kashrut and the Jewish calendar. Use this whenever the user asks for a recipe, what to cook, how long or how hot to bake or cook something, ingredient substitutions, what goes with what, or holiday or Shabbat menus, and they write in Hebrew, are in Israel, or ask for an Israeli version. Also use it for any מתכון / בישול / אפייה / "מה להכין" question, even if they never mention blogs or Israel. Do NOT use for restaurant operations or food-business licensing (use israeli-restaurant-ops or israeli-food-business-compliance).
 license: MIT
 compatibility: Needs a web search tool, and ideally a web fetch tool. Works with Claude Code, Claude.ai, Cursor and other Agent Skills clients.
-metadata:
-  author: Maor Rocky
-  version: 1.0.1
-  display_name:
-    he: מתכונים ישראליים
-    en: Israeli Recipes
-  display_description:
-    he: עונה על שאלות בישול ומתכונים בסגנון ישראלי, על סמך חיפוש חי בבלוגי האוכל המובילים בישראל (Foody, 10 דקות, mako אוכל, ynet אוכל, עוגיו ועוד), עם מצרכים ישראליים, יחידות מטריות, צלזיוס, כשרות וחגים.
-    en: Answers cooking and recipe questions the Israeli way, grounded in live searches of top Israeli food blogs (Foody, 10 Dakot, mako, ynet, Oogio and more), with Israeli ingredients, metric units, Celsius, kashrut and holidays.
-  tags:
-    he:
-      - מתכונים
-      - בישול
-      - אפייה
-      - כשרות
-      - חגים
-      - ישראל
-    en:
-      - recipes
-      - cooking
-      - baking
-      - kosher
-      - holidays
-      - israel
 ---
 
 # Israeli recipes
