@@ -14,4 +14,6 @@ The agent uses its own web search and fetch tools.
 - **Claude.ai / Claude desktop**: zip the `israeli-recipes` folder and upload it under Settings → Capabilities → Skills.
 - **Other agents (ChatGPT, Gemini…)**: paste `SKILL.md` (plus the references) into a custom GPT / Gem's instructions.
 
-An earlier version of this repo was an MCP server with a crawler. It is still in git history (commit `fed32de`).
+## License
+
+MIT
