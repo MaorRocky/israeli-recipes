@@ -29,7 +29,7 @@ A "כוס" in Israeli recipes = 240 ml, the same as an American cup.
 | °F → °C | (F − 32) × 5/9, rounded to the nearest 10: 325°F→160, 350°F→180, 375°F→190, 400°F→200, 425°F→220, 450°F→230 |
 
 ## 2. Ovens and pans
-- Many Israeli ovens have "טורבו" (fan). Fan ≈ 10–20°C lower than "עליון-תחתון" (top-bottom).
+- Many Israeli ovens have "טורבו" (fan). Fan ≈ 10 to 20°C lower than "עליון-תחתון" (top-bottom).
   When a source names the mode, keep it.
 - Common pans: תבנית אינגליש קייק (~30 cm loaf), תבנית עגולה 24 / 26 cm, תבנית מלבנית 20×30 / 25×35 cm, תבנית
   קוגלהוף, תבנית מאפינס 12.
@@ -99,4 +99,4 @@ Many Israelis keep kosher, and even many who don't avoid mixing meat and dairy a
 ## 7. Seasonal produce in Israel
 - Winter: strawberries, citrus, cauliflower, kohlrabi, fennel, leafy greens.
 - Summer: watermelon, melon, mango, figs, grapes, corn, peaches.
-- Avocado roughly October–April. Pomegranates in autumn (around Rosh Hashana).
+- Avocado roughly October-April. Pomegranates in autumn (around Rosh Hashana).

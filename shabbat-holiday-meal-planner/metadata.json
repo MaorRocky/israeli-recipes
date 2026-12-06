@@ -1,0 +1,18 @@
+{
+  "author": "MaorRocky",
+  "version": "2.0.0",
+  "category": "food-and-dining",
+  "tags": {
+    "he": ["תפריט לשבת", "ארוחת חג", "רשימת קניות", "כשרות", "אירוח", "מתכונים"],
+    "en": ["shabbat-menu", "holiday-meal", "shopping-list", "kosher", "hosting", "recipes"]
+  },
+  "display_name": {
+    "he": "מתכנן ארוחות שבת וחג",
+    "en": "Shabbat and Holiday Meal Planner"
+  },
+  "display_description": {
+    "he": "מתכנן ארוחת שבת או חג למשפחה ישראלית ומחזיר חבילה מוכנה לקנייה: תפריט שנבדק לכשרות ובנוי ממתכונים מבלוגי האוכל המובילים בישראל, כמויות מותאמות למספר האורחים, רשימת קניות אחת מאוחדת לפי מחלקות בסופר בלי מה שכבר יש בבית, ולוח זמנים להכנה מחמישי עד שישי. מתאים לארוחת שישי, ראש השנה, ליל הסדר, שבועות, סוכות וחנוכה.",
+    "en": "Plans a Shabbat or Jewish holiday meal for an Israeli household and returns a ready-to-shop package: a kashrut-checked menu built from recipes on top Israeli food blogs, quantities scaled to the number of guests, one merged shopping list sorted by supermarket section minus what is already at home, and a Thursday to Friday prep timeline. Covers Friday night dinners, Rosh Hashana, Pesach seder, Shavuot, Sukkot and Hanukkah."
+  },
+  "supported_agents": ["claude-code", "cursor", "opencode", "codex", "gemini-cli", "claude-desktop", "claude-ai", "chatgpt", "gemini-spark"]
+}

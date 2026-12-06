@@ -11,7 +11,7 @@ Search these first. They're all in Hebrew and written for Israeli kitchens.
 | עוגיו | `oogio.net` | Baking: cakes, cookies, yeast doughs, cheesecakes | `oogio.net/...` |
 | בישולים (Osem) | `bishulim.co.il` | Family and everyday cooking. It's Osem's brand site, so expect Osem products in the ingredients and swap in generic ones | `bishulim.co.il/...` |
 | כיפה אוכל | `kipa.co.il` | Kosher-focused, Shabbat and holiday cooking | `kipa.co.il/אוכל/...` |
-| השולחן | `hashulchan.co.il` | Food-magazine recipes and restaurant chefs. Blocks automated page loads, so use it through search snippets or skip it | — |
+| השולחן | `hashulchan.co.il` | Food-magazine recipes and restaurant chefs. Blocks automated page loads, so use it through search snippets or skip it |, |
 
 ## Search tips
 - Search one or two sites per query, or use the search tool's domain filter. Long `site:A OR site:B OR site:C` chains tend to miss Foody and 10 דקות.
